@@ -35,7 +35,7 @@ PROJECTS:
   - Role-based authorization for Employee, HR, and Admin workflows.
 
 EDUCATION:
-• B.Tech, Artificial Intelligence & Data Science - Sri Venkatesvaraa College of Technology (2022 - 2026), CGPA: 8.1
+• B.Tech, Artificial Intelligence & Data Science - Sri Venkatesvaraa College of Technology (2022 - 2026), CGPA: 8.3
 
 SKILLS:
 • Data Engineering: Python, SQL, PySpark, Apache Spark, Databricks, Azure Data Factory, ETL/ELT, Delta Lake, Medallion Architecture, Incremental Loading
@@ -89,7 +89,7 @@ SKILLS:
           </div>
 
           <h2>PROFILE</h2>
-          <p>B.Tech graduate (Artificial Intelligence &amp; Data Science) passionate about Data Engineering and Full Stack Development. Experienced in building reliable data pipelines and REST APIs using Python, PySpark, Databricks, Java, and Spring Boot.</p>
+          <p>B.Tech graduate in Artificial Intelligence &amp; Data Science focused on Data Engineering. Skilled in Python, SQL, PySpark, Apache Spark, Databricks, and Azure Data Factory, with hands-on project experience building ETL pipelines, Medallion Architecture workflows, and watermark-based incremental data loads. Also experienced in Java and Spring Boot backend development.</p>
 
           <h2>EXPERIENCE</h2>
           <div class="job">
@@ -112,14 +112,14 @@ SKILLS:
           <h2>PROJECTS</h2>
           <div class="job">
             <div class="job-title">E-Commerce Data Engineering Pipeline</div>
-            <div class="company">PySpark, Databricks, Delta Lake, Unity Catalog</div>
+            <div class="company">Python, PySpark, Databricks, Delta Lake, Unity Catalog</div>
             <ul>
               <li>Built Bronze/Silver/Gold Medallion Architecture pipeline with incremental loading via Delta Lake.</li>
             </ul>
           </div>
           <div class="job">
             <div class="job-title">Azure Data Factory Incremental Load Pipeline</div>
-            <div class="company">Azure Data Factory, PostgreSQL, Azure SQL Database</div>
+            <div class="company">Azure Data Factory, PostgreSQL, Azure SQL Database, Incremental ETL</div>
             <ul>
               <li>Designed watermark-based incremental ETL pipeline using Lookup and Copy Data activities.</li>
             </ul>
@@ -144,6 +144,20 @@ SKILLS:
           <h2>SKILLS</h2>
           <div class="skills">
             <div class="skill">Python</div>
+            <div class="skill">SQL</div>
+            <div class="skill">PySpark</div>
+            <div class="skill">Apache Spark</div>
+            <div class="skill">Databricks</div>
+            <div class="skill">Azure Data Factory</div>
+            <div class="skill">Delta Lake</div>
+            <div class="skill">ETL/ELT</div>
+            <div class="skill">PostgreSQL</div>
+            <div class="skill">Azure SQL</div>
+            <div class="skill">ADLS Gen2</div>
+            <div class="skill">Java</div>
+            <div class="skill">Spring Boot</div>
+            <div class="skill">Git / GitHub</div>
+          </div>
             <div class="skill">PySpark</div>
             <div class="skill">SQL</div>
             <div class="skill">Apache Spark</div>
