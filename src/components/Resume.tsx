@@ -7,13 +7,13 @@ const Resume = () => {
 
   const handleDownloadResume = () => {
     const resumeContent = `
-JYOTHISH MYPATI - DATA ENGINEER | FULL STACK DEVELOPER
+JYOTHISH MYPATI - DATA ENGINEER | PYSPARK | DATABRICKS | AZURE DATA FACTORY
 Email: jyothish1315@gmail.com
 Phone: +91 6300351586
 Location: India
 
 PROFILE:
-B.Tech graduate (Artificial Intelligence & Data Science) passionate about Data Engineering and Full Stack Development. Experienced in building reliable data pipelines and REST APIs using Python, PySpark, Databricks, Java, and Spring Boot.
+B.Tech graduate in Artificial Intelligence & Data Science focused on Data Engineering. Skilled in Python, SQL, PySpark, Apache Spark, Databricks, and Azure Data Factory, with hands-on project experience building ETL pipelines, Medallion Architecture workflows, and watermark-based incremental data loads. Also experienced in Java and Spring Boot backend development.
 
 EXPERIENCE:
 • Java Full Stack Developer Intern (Onsite) - BridgeLabz Solutions LLP, Bengaluru (May 2026 - Oct 2026)
@@ -26,10 +26,10 @@ EXPERIENCE:
 
 PROJECTS:
 • E-Commerce Data Engineering Pipeline - PySpark, Databricks, Delta Lake, Unity Catalog
-  - Built Bronze/Silver/Gold Medallion Architecture pipeline with incremental loading via Delta Lake.
+  - Developed an end-to-end Databricks data pipeline using PySpark and Delta Lake, organizing data into Bronze, Silver, and Gold layers with data transformations and incremental processing.
 
 • Azure Data Factory Incremental Load Pipeline - ADF, PostgreSQL, Azure SQL
-  - Designed watermark-based incremental ETL pipeline using Lookup and Copy Data activities.
+  - Designed a watermark-based incremental ETL pipeline to load data from PostgreSQL into Azure SQL Database using Azure Data Factory Lookup and Copy Data activities.
 
 • Employee Leave & Attendance Management System - Java, Spring Boot, Spring Security, PostgreSQL, JWT
   - Role-based authorization for Employee, HR, and Admin workflows.
@@ -38,10 +38,10 @@ EDUCATION:
 • B.Tech, Artificial Intelligence & Data Science - Sri Venkatesvaraa College of Technology (2022 - 2026), CGPA: 8.1
 
 SKILLS:
-• Data Engineering: Python, PySpark, SQL, Apache Spark, Databricks, Delta Lake, ETL/ELT, Azure Data Factory
-• Backend: Java, Spring Boot, Hibernate/JPA, REST APIs, JWT
+• Data Engineering: Python, SQL, PySpark, Apache Spark, Databricks, Azure Data Factory, ETL/ELT, Delta Lake, Medallion Architecture, Incremental Loading
+• Additional Development: Java, Spring Boot, Hibernate/JPA, REST APIs
 • Databases: PostgreSQL, MySQL, Azure SQL Database
-• Frontend: React.js, HTML5, CSS3, JavaScript
+• Cloud & Tools: Azure Storage, ADLS Gen2, Git, GitHub, VS Code
 • Tools: Git, GitHub, Azure (ADLS Gen2, Storage)
     `;
 
@@ -80,7 +80,7 @@ SKILLS:
           </style>
         </head>
         <body>
-          <h1>Jyothish Mypati — Data Engineer | Full Stack Developer</h1>
+          <h1>Jyothish Mypati — Data Engineer</h1>
 
           <div class="section">
             <strong>Email:</strong> jyothish1315@gmail.com<br>
@@ -184,7 +184,7 @@ SKILLS:
     {
       icon: Calendar,
       title: "4+ Projects",
-      description: "Data engineering pipelines and full-stack backend applications"
+      description: "PySpark, Databricks, and Azure Data Factory pipeline projects"
     },
     {
       icon: MapPin,
@@ -202,7 +202,7 @@ SKILLS:
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold mb-6">Resume</h2>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-              Building reliable data pipelines and modern full-stack applications.
+              Building data pipelines using Python, PySpark, Databricks, SQL, and Azure Data Factory.
             </p>
           </div>
 
@@ -272,8 +272,8 @@ SKILLS:
                 <div className="border-l-3 border-blue-500 pl-6 relative">
                   <div className="absolute -left-2 top-0 w-4 h-4 bg-blue-500 rounded-full"></div>
                   <h4 className="font-semibold text-lg">B.Tech, Artificial Intelligence &amp; Data Science</h4>
-                  <p className="text-sm text-muted-foreground mb-2">Sri Venkatesvaraa College of Technology • 2022 - 2026 • CGPA: 8.1</p>
-                  <p className="text-sm leading-relaxed">Focus on Data Engineering and Full-Stack Development.</p>
+                  <p className="text-sm text-muted-foreground mb-2">Sri Venkatesvaraa College of Technology • 2022 - 2026 • CGPA: 8.3</p>
+                  <p className="text-sm leading-relaxed">Focus on Data Engineering, ETL pipelines, distributed processing, and cloud data workflows.</p>
                 </div>
               </div>
             </div>
